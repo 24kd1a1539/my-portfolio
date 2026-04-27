@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tejaswani Manyala | Portfolio</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+
+  <style>
+    :root {
+      --primary: #1e3a5f;
+      --secondary: #2f5d8a;
+      --accent: #dbeafe;
+      --text: #1f2937;
+      --shadow: 0 12px 28px rgba(15, 23, 42, 0.12);
+      --radius: 22px;
+    }
+
+    * {
+      scroll-behavior: smooth;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #eef4fb, #f8fafc);
+      color: var(--text);
+    }
+
+    .navbar {
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(12px);
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+    }
+
+    .navbar-brand {
+      font-weight: 700;
+      color: var(--primary) !important;
+    }
+
+    .nav-link {
+      color: var(--primary) !important;
+      font-weight: 500;
+      position: relative;
+      margin-left: 10px;
+    }
+
+    .nav-link::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -4px;
+      width: 0;
+      height: 2px;
+      background: var(--secondary);
+      transition: 0.3s;
+    }
+
+    .nav-link:hover::after {
+      width: 100%;
+    }
+
+    .hero {
+      padding: 90px 0 60px;
+    }
+
+    .glass-card {
+      background: rgba(255, 255, 255, 0.84);
+      border: 1px solid rgba(255, 255, 255, 0.7);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(10px);
+    }
+
+    .elev-card {
+      background: #fff;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      transition: 0.35s ease;
+      height: 100%;
+    }
+
+    .elev-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 18px 36px rgba(15, 23, 42, 0.16);
+    }
+
+    .profile-img {
+      width: 240px;
+      height: 240px;
+      object-fit: cover;
+      object-position: center;
+      border-radius: 28px;
+      border: 6px solid #fff;
+      box-shadow: 0 18px 40px rgba(30, 58, 95, 0.25);
+      display: block;
+      margin: 0 auto;
+      background: #e5e7eb;
+    }
+
+    .section-title {
+      font-size: 2rem;
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: 1.8rem;
+      text-align: center;
+    }
+
+    .about-content {
+      max-width: 900px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    .about-content p,
+    .about-content div {
+      text-align: center;
+    }
+
+    .chip {
+      display: inline-block;
+      padding: 10px 16px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, var(--primary), var(--secondary));
+      color: #fff;
+      font-size: 0.9rem;
+      margin: 6px;
+      box-shadow: 0 8px 18px rgba(30, 58, 95, 0.12);
+    }
+
+    .icon-wrap {
+      width: 52px;
+      height: 52px;
+      display: grid;
+      place-items: center;
+      border-radius: 16px;
+      background: var(--accent);
+      color: var(--primary);
+      font-size: 1.3rem;
+    }
+
+    footer {
+      background: var(--primary);
+      color: white;
+      padding: 18px 0;
+      margin-top: 50px;
+    }
+
+    @media (max-width: 991px) {
+      .hero {
+        padding-top: 70px;
+      }
+
+      .profile-img {
+        width: 200px;
+        height: 200px;
+      }
+    }
+
+    @media (max-width: 576px) {
+      .profile-img {
+        width: 170px;
+        height: 170px;
+      }
+
+      .section-title {
+        font-size: 1.7rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="#">Tejaswani Manyala</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#internships">Internships</a></li>
+          <li class="nav-item"><a class="nav-link" href="#certifications">Certifications</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <section class="hero container">
+    <div class="glass-card p-4 p-md-5">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-4 text-center">
+          <img src="tejpic.jpg.jpg" alt="Tejaswani Manyala" class="profile-img img-fluid" />
+        </div>
+
+        <div class="col-lg-8">
+          <h1 class="fw-bold display-5 text-primary">Tejaswani Manyala</h1>
+          <p class="lead mb-2">B.Tech Student • Web Developer • Creative Learner</p>
+          <p class="mb-3">
+            A motivated B.Tech student with a strong interest in front-end development,
+            user-focused design, and building clean digital experiences.
+          </p>
+
+          <div class="row g-3 small">
+            <div class="col-md-6"><i class="bi bi-envelope me-2"></i>tejaswanimanyala@gmail.com</div>
+            <div class="col-md-6"><i class="bi bi-envelope me-2"></i>24kd1a1539@lendi.edu.in</div>
+            <div class="col-md-6"><i class="bi bi-telephone me-2"></i>8106102892</div>
+            <div class="col-md-6"><i class="bi bi-geo-alt me-2"></i>Visakhapatnam, Andhra Pradesh</div>
+            <div class="col-md-6"><i class="bi bi-github me-2"></i>github.com/24kd1a1539</div>
+            <div class="col-md-6"><i class="bi bi-linkedin me-2"></i>linkedin.com/in/manyala-tejaswani-47654834a</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="container py-5">
+    <h2 class="section-title">About Me</h2>
+    <div class="glass-card p-4 p-md-5">
+      <div class="about-content">
+        <h4 class="fw-bold text-primary mb-3">Profile Summary</h4>
+        <p class="mb-3">
+          I am a B.Tech student specializing in <strong>Computer Science and System Engineering</strong>,
+          passionate about web development, creative problem-solving, and building user-friendly digital solutions.
+        </p>
+
+        <div class="row small g-3 mb-4 justify-content-center">
+          <div class="col-md-6"><strong>Branch:</strong> Computer Science and System Engineering</div>
+          <div class="col-md-6"><strong>Batch:</strong> 2024 – 2028</div>
+          <div class="col-md-6"><strong>Date of Birth:</strong> 19th July 2005</div>
+          <div class="col-md-6"><strong>Languages Known:</strong> English, Telugu</div>
+          <div class="col-12"><strong>Address:</strong> Peddipalem, Visakhapatnam</div>
+        </div>
+
+        <h4 class="fw-bold text-primary mb-3">Digital Presence</h4>
+        <p class="mb-2"><i class="bi bi-github me-2"></i><strong>GitHub:</strong> github.com/24kd1a1539</p>
+        <p class="mb-2"><i class="bi bi-envelope me-2"></i><strong>Email:</strong> tejaswanimanyala@gmail.com</p>
+        <p class="mb-3"><i class="bi bi-linkedin me-2"></i><strong>LinkedIn:</strong> linkedin.com/in/manyala-tejaswani-47654834a</p>
+
+        <h4 class="fw-bold text-primary mt-4 mb-3">Education</h4>
+        <p class="mb-2"><strong>Lendi Institute of Engineering and Technology</strong>, Vizianagaram</p>
+        <p class="small mb-3">B.Tech in Computer Science and System Engineering (2024 – 2028)</p>
+
+        <h4 class="fw-bold text-primary mb-3">Academic Focus</h4>
+        <p class="mb-2">
+          <strong>Relevant Coursework:</strong> Data Structures, Database Management Systems,
+          Operating Systems, Computer Networks, Object-Oriented Programming, Software Engineering,
+          Web Technologies, and Cyber Security.
+        </p>
+        <p class="mb-0"><strong>Honors Subject:</strong> Introduction to Data Science</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="container py-5">
+    <h2 class="section-title">Skills</h2>
+    <div class="glass-card p-4 text-center">
+      <span class="chip">HTML</span>
+      <span class="chip">CSS</span>
+      <span class="chip">Bootstrap</span>
+      <span class="chip">JavaScript</span>
+      <span class="chip">C</span>
+      <span class="chip">Python</span>
+      <span class="chip">GitHub</span>
+    </div>
+  </section>
+
+  <section id="projects" class="container py-5">
+    <h2 class="section-title">Projects</h2>
+    <div class="row g-4">
+      <div class="col-md-4"><div class="elev-card p-4"><div class="icon-wrap mb-3"><i class="bi bi-calendar-check"></i></div><h5>Leave Management System</h5><p>A formal web interface to manage employee leave applications, approvals, and records efficiently.</p></div></div>
+      <div class="col-md-4"><div class="elev-card p-4"><div class="icon-wrap mb-3"><i class="bi bi-person-badge"></i></div><h5>Portfolio Website</h5><p>A responsive personal portfolio with professional structure and modern styling.</p></div></div>
+      <div class="col-md-4"><div class="elev-card p-4"><div class="icon-wrap mb-3"><i class="bi bi-calculator"></i></div><h5>Simple Calculator</h5><p>A basic web calculator built with structured layout and clean user interaction.</p></div></div>
+      <div class="col-md-4"><div class="elev-card p-4"><div class="icon-wrap mb-3"><i class="bi bi-compass"></i></div><h5>Career Compass</h5><p>Career Compass is a smart career guidance platform that helps students explore suitable career paths and future opportunities.</p></div></div>
+    </div>
+  </section>
+
+  <section id="internships" class="container py-5">
+    <h2 class="section-title">Internships</h2>
+    <div class="row g-4">
+      <div class="col-md-4"><div class="elev-card p-4"><div class="icon-wrap mb-3"><i class="bi bi-shield-check"></i></div><h5>Palo Alto Cybersecurity Virtual Internship</h5><p>Completed Palo Alto Cybersecurity Virtual Internship with hands-on experience in cybersecurity fundamentals, threat analysis, and network security.</p></div></div>
+      <div class="col-md-4"><div class="elev-card p-4"><div class="icon-wrap mb-3"><i class="bi bi-cpu"></i></div><h5>AWS Generative AI Virtual Internship</h5><p>Completed AWS Generative AI Virtual Internship with basic knowledge of generative AI and AWS tools.</p></div></div>
+      <div class="col-md-4"><div class="elev-card p-4"><div class="icon-wrap mb-3"><i class="bi bi-cloud"></i></div><h5>AWS Cloud Virtual Internship</h5><p>Completed AWS Cloud Virtual Internship with basic knowledge of cloud services and AWS fundamentals.</p></div></div>
+      <div class="col-md-4"><div class="elev-card p-4"><div class="icon-wrap mb-3"><i class="bi bi-code-slash"></i></div><h5>Web Full Stack Developer Virtual Internship</h5><p>Completed Web Full Stack Developer Virtual Internship with basic skills in frontend, backend, and database development.</p></div></div>
+    </div>
+  </section>
+
+  <section id="certifications" class="container py-5">
+    <h2 class="section-title">Certifications</h2>
+    <div class="row g-4 justify-content-center">
+      <div class="col-md-6">
+        <div class="elev-card p-4 text-center">
+          <h5>Digital Cyber Warrior Mission</h5>
+          <p class="mb-0">CSAI • CMAI • IHRO Digital Cyber Warrior Mission Certification</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="container py-5">
+    <h2 class="section-title">Contact</h2>
+    <div class="glass-card p-4 text-center">
+      <p class="mb-2"><strong>Email:</strong> tejaswanimanyala@gmail.com</p>
+      <p class="mb-2"><strong>Phone:</strong> 8106102892</p>
+    </div>
+  </section>
+
+  <footer class="text-center">
+    <div class="container">© 2026 Tejaswani Manyala • All Rights Reserved</div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
